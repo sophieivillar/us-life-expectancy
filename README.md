@@ -10,7 +10,7 @@ Sophie Villar, Reem Mounir, Josie Spayd
 
 The objective of this project is to investigate a chosen dataset relating to our groups interest and write a functional program aimed at recieving useful information. Our chosen datasets reflects estimates of life expectancy at birth during the year of 2018 and 2020. Within our datasets, the estimates of life expectancy at birth are organized by total, male, and female populations based in each of the fifty states as well as the District of Columbia (D.C.). 
 
-Our motive behind our project focuses on the perspective of a researcher from the U.S. Department of Health and Human Services that is interested in how life expectancies shifted before and during the COVID-19 pandemic. With a range of data spanning two years, any information we extract with our program would be considered valid for confirming a significant comparison. 
+Our motive behind our project focuses on the perspective of a researcher from the U.S. Department of Health and Human Services that is interested in how life expectancies shifted before and during the COVID-19 pandemic. Understanding these past health disparities would then help researchers identify vulnerable populations and investigate where health resources may be needed most. 
 
 2. **specify the questions that you are asking (with the form of the expected answers) and the potential benefits that one would have**
 
@@ -92,9 +92,6 @@ Life expectancy is a great way to study the overall population health. However, 
 
 2. Screenshots that you feel is necessary to show project's complexity such as block diagrams, snippets, of the code that carries explicitly a method, a top-level code, etc.
 
-![alt text](image.png)
-                    Figure 1: Plot 2 Code 
-
 - Plot 2: Gender Life Expectancy Gap by State
     - Data Preparation: To compare the gender life expectancy gap across the individual states, 
     the 2018 and 2020 datasets were combined in a single dataframe. The datasets were matched by state names and suffixes were added to differentiate between data from different years.
@@ -115,11 +112,11 @@ Life expectancy is a great way to study the overall population health. However, 
 ## Results:
 1. Question 1 Results:
 
-![alt text](image-3.png)
+![Changes in Gender Gap](images/image-3.png)
 
 Figure 2: Plot 1 Generated from Question 1 Script
 
-![alt text](image-2.png)
+![Changes based on state](images/image-2.png)
 
 Figure 3: Plot 2 Generated from Question 1 Script
 
@@ -170,18 +167,27 @@ Based on the results of the Question2.py script, overall life expectancy decreas
 3. Question 3 Conclusions:
 Based on the results of the Question3.py script, the overall life expectancy decreased across the U.S. and the life expectancy gap between males and females increased across the U.S.. Alongside this, the correlation coefficient became more negative which indicates a stronger relationship between a high overall life expectancy and a small life expectancy gap in males and females in 2020. These findings support our expectation that life expectancy may have been affected by the COVID-19 pandemic. However, this alone cannot establish that COVID-19 is what actually caused these changes. Ultimately, the results suggest that the relationship between the overall life expectancy and the life expectancy gap between males and females changed from 2018 to 2020. Further data would need to be analyzed in order to better understand the effects of the COVID-19 pandemic on the life expectancy across the U.S.. 
 
+## Individual Reflections:
+1. Sophie Villar:
+Throughout this project, I felt I was able to apply the skills I developed throughout the course in a more meaningful way. As someone who is very familiar with software such as Microsoft Excel, I was surprised to see how Python could be used in similar ways to analyze raw data and produce meaningful results. In relation to our topic, I gained a greater appreciation for the importance of collecting and analyzing public health data. While examining an individual state's life expectancy can provide valuable insight, comparing data across the entire country can highlight disparities that may have otherwise gone unnoticed. I also learned how statistical analysis can help put individual changes into perspective and identify broader trends within a dataset. If I were to complete this project again, I would be interested in incorporating data from the years before, between, and after our selected years.This would allow us to determine whether our findings were consistent with long-term trends or reflected temporary fluctuations, ultimately allowing us to draw more informed conclusions.
+
+Reflecting on my growth throughout this semester, I remember feeling nervous about starting this course due to my limited experience with coding. Now that the course is complete, I feel much more confident in both my ability to code in Python and my abilitiy to learn new skills outside of my comfort zone. I am particularily proud of how much more comfortable I have become approaching unfamiliar problems independently. I've also learned more about the study and work habits that allow me to succeed in courses like this one. I have developed a better understanding of my personal limits and the importance of spreading out my workload to avoid becoming overwhelmed.
+
+Overall, I felt that the assignments throughout the course were manageable and provided ample opportunities to apply the concepts introduced in lectures and assessments. I particularly appreciated having sufficient time to work through assignments, which allowed me to troubleshoot issues and develop a deeper understanding of the material. My only suggestion would be to reconsider the timing of some of the assignments, as their deadlines overlapped considerably with larger assessments. This made it difficult to dedicate the attention I would have like to put in for both. Ultimately, I am proud of the progress I have made throughout the semester and I feel better prepared to apply these computational methods in future engineering courses.
+
+2. Reem Mournir:
+3. Josie Spayd:
 
 ## Actions that need to be completed:
 will be populated later
 1. list all actions that need to be completed (checklist)
 
-    - Identify methods and metrics to answer questions [✓]
-    - Create a GitHub Repo and add the methods and metrics to it [✓]
-    - Submit the link of the GitHub repo as a URL for Phase 1 [✓]
-    - Create a Python script file for each question [✓]
-    - Use print() function to clearly indicate metrics calculated [✓]
-    - Use matplotlib to generate graphs [✓]
-    - Submit the link of the GitHub repo as a URL for Phase 2 []
+    - Finalize your project execution [✓]
+    - Compose conclusion and reflections [✓]
+    - Present the project and showcase the python demo [✓]
+    - Submit presentation and demo to the dedicated canvas assignment [✓]
+    - Finalize the GitHub repo [✓]
+    - Submit project report and source code as a URL of the GitHub to the dedicated canvas assignment [✓]
 
 2. mention the issues that the group is facing for each action, if any
 - N/A
@@ -192,20 +198,3 @@ list all references the group used for the project (including journal/conference
 - 2018 dataset: https://catalog.data.gov/dataset/u-s-state-life-expectancy-by-sex-2018?from_hint=eyJxIjoiVS5TLiBsaWZlIGV4cGVjdGFuY3kgYnkgc2V4Iiwic29ydCI6InJlbGV2YW5jZSJ9  
 - 2020 dataset: https://catalog.data.gov/dataset/u-s-state-life-expectancy-by-sex-2020?from_hint=eyJxIjoiZmVtYWxlIiwic29ydCI6InBvcHVsYXJpdHkifQ%3D%3D 
 - course canvas page (lecture slides): https://canvas.jmu.edu/courses/2193471/files/folder/Lecture%20Notes  
-
-**this is all used as a key for writing, do not delete anything below!**
-paragraph `import matlpotlib`
-
-paragraph *italic* or **bold**
-
-    import matplotlip
-
-OR
-
-``` 
-import matplotlib
-```
-
-Link [Text](URL)
-
-images as ![Caption](URL)

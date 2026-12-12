@@ -93,7 +93,7 @@ plt.xlabel("Year")
 plt.ylabel("Average Gender Gap (Years)")
 plt.ylim(0, max(avg_gaps)+1)
 plt.savefig("plots/average_gender_gap.png")
-plt.show
+plt.show()
 # create plot 2 to compare gender gaps across individual states
 # combine and sort the two years into a single dataframe
 comparison = pd.merge(gap_2018[["State", "Gender Gap"]], gap_2020[["State", "Gender Gap"]], 
