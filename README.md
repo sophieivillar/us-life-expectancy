@@ -182,7 +182,7 @@ Throughout the semester I feel that I have grown in my skills with working with 
 
 I appreciated that the assignments provided us with opportunities to practice different programming concepts that we learned in class, before needing to apply them to a big project. One suggestion I would have is to provide more examples of how to approach specific concepts that are needed for the projects. Overall, I think this assignment was a great way to bring together all the skills that we developed throughout the semester and demonstrate how coding and data analysis can be used to answer real world questions. 
 
-4. Josie Spayd:
+3. Josie Spayd:
 
 ## Actions that need to be completed:
 will be populated later
