@@ -175,8 +175,14 @@ Reflecting on my growth throughout this semester, I remember feeling nervous abo
 
 Overall, I felt that the assignments throughout the course were manageable and provided ample opportunities to apply the concepts introduced in lectures and assessments. I particularly appreciated having sufficient time to work through assignments, which allowed me to troubleshoot issues and develop a deeper understanding of the material. My only suggestion would be to reconsider the timing of some of the assignments, as their deadlines overlapped considerably with larger assessments. This made it difficult to dedicate the attention I would have like to put in for both. Ultimately, I am proud of the progress I have made throughout the semester and I feel better prepared to apply these computational methods in future engineering courses.
 
-2. Reem Mournir:
-3. Josie Spayd:
+2. Reem Mounir:
+Overall, this assignment challenged me to apply what we had been learning in class to a real world dataset. I was surprised at how much work went into preparing and organizing the data before I could even begin answering my questions. I also learned that the way data is analyzed can influence how the questions are answered and interpreted. For example, I used linear regression and correlation coefficients to answer my question, and I was surprised to see that the negative relationship became stronger in 2020. I also learned the importance of recognizing the limitations of the data and not assuming causation. Although our data was between 2018 and 2020 we couldn't assume that the changes that occurred were due to COVID-19, from the dataset alone. If I were to do this assignment again, I would organize my code more efficiently and test smaller sections rather than having to troubleshoot multiple issues at once.
+
+Throughout the semester I feel that I have grown in my skills with working with data, using Python, and solving problems that may not have one particular solution. At the beginning of the semester, I was not confident at all in my ability to write code and especially a code that needed to solve a specific question. However, throughout this assignment and semester I have become more confident in my ability to create code, organize data, perform calculations, and create plots. One of my biggest improvements was learning how to troubleshoot errors and understand what my code was doing. I also learned that data analysis involves way more that just producing results and plots. It requires interpretation and understanding. I feel more confident in my coding skills and better prepared to approach problems. 
+
+I appreciated that the assignments provided us with opportunities to practice different programming concepts that we learned in class, before needing to apply them to a big project. One suggestion I would have is to provide more examples of how to approach specific concepts that are needed for the projects. Overall, I think this assignment was a great way to bring together all the skills that we developed throughout the semester and demonstrate how coding and data analysis can be used to answer real world questions. 
+
+4. Josie Spayd:
 
 ## Actions that need to be completed:
 will be populated later
